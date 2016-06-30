@@ -1,3 +1,3 @@
 Welcome to the Libparc wiki!
 
-[C Style Guide](Introduction)
+[C Style Guide](StyleGuide-Introduction)
