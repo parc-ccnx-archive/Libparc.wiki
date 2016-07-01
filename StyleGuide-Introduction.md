@@ -2,7 +2,7 @@
 | Chapter                |  |
 | --------------- |:---------|
 | [Introduction](StyleGuide-Introduction.md )||
-| [General Principles](StyleGuide-GeneralPrincples.md )||
+| [General Principles](StyleGuide-GeneralPrinciples.md )||
 | [Files](StyleGuide-Files.md )||
 | [C Header Files](StyleGuide-CHeaderFiles.md)||
 | [C Source Files](StyleGuide-CSourceFiles.md )||
