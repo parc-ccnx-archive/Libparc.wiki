@@ -1,14 +1,14 @@
 
 | Chapter                |  |
 | --------------- |:---------|
-| [Introduction](StyleGuide-Introduction.md )||
-| [General Principles](StyleGuide-GeneralPrinciples.md )||
-| [Files](StyleGuide-Files.md )||
-| [C Header Files](StyleGuide-CHeaderFiles.md)||
-| [C Source Files](StyleGuide-CSourceFiles.md )||
-| [Comments](StyleGuide-Comments.md )||
-| [Functions](StyleGuide-Functions.md)||
-| [Statements](StyleGuide-Statements.md )||
+| [Introduction](StyleGuide-Introduction )||
+| [General Principles](StyleGuide-GeneralPrinciples )||
+| [Files](StyleGuide-Files )||
+| [C Header Files](StyleGuide-CHeaderFiles)||
+| [C Source Files](StyleGuide-CSourceFiles )||
+| [Comments](StyleGuide-Comments )||
+| [Functions](StyleGuide-Functions)||
+| [Statements](StyleGuide-Statements )||
 
 # Introduction
 Whether for coding style or in design, why have any kind of programming language conventions?
