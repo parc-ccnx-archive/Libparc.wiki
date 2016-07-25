@@ -1,14 +1,16 @@
+# PARC C Style Guide
+Glenn Scott - Computing Science Laboratory
 
-| Chapter                |  |
-| --------------- |:---------|
-| [Introduction](StyleGuide-Introduction )||
-| [General Principles](StyleGuide-GeneralPrinciples )||
-| [Files](StyleGuide-Files )||
-| [C Header Files](StyleGuide-CHeaderFiles)||
-| [C Source Files](StyleGuide-CSourceFiles )||
-| [Comments](StyleGuide-Comments )||
-| [Functions](StyleGuide-Functions)||
-| [Statements](StyleGuide-Statements )||
+| Chapter                |
+| --------------- |
+| [Introduction](StyleGuide-Introduction )|
+| [General Principles](StyleGuide-GeneralPrinciples )|
+| [Files](StyleGuide-Files )|
+| [C Header Files](StyleGuide-CHeaderFiles)|
+| [C Source Files](StyleGuide-CSourceFiles )|
+| [Comments](StyleGuide-Comments )|
+| [Functions](StyleGuide-Functions)|
+| [Statements](StyleGuide-Statements )|
 
 # Introduction
 Whether for coding style or in design, why have any kind of programming language conventions?
@@ -59,8 +61,6 @@ tradition.
 Often organized as a set of ”dos and don’ts”, each recommendation is
 accompanied by a description or rationale.
 
-If you think conforming to a style guide is tedious, try writing one.
-
 A guide like this is only a tool. Source conforming to this or any other style
 guide is not necessarily guaranteed to be good software - writing software that
 conforms to a style guide does not automatically make one a good programmer.
@@ -82,3 +82,5 @@ though it is not a substitute for sound professional judgement.
 
 This set of articles is a work-in-progress and undergoes updates and
 reorganization as needed.
+
+If you think conforming to a style guide is tedious, try writing one.
