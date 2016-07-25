@@ -1,4 +1,3 @@
-# PARC C Style Guide
 Glenn Scott - Computing Science Laboratory
 
 | Chapter         |
