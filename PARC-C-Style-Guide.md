@@ -1,4 +1,4 @@
-Glenn Scott - Computing Science Laboratory
+Glenn Scott - PARC Computing Science Laboratory
 
 | Chapter         |
 | --------------- |
