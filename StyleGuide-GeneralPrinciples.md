@@ -5,9 +5,9 @@ All code should use follow the C99 standard and use C99 (ISO/IEC 9899:1999) feat
 
 ## Naming
 
-Use clear, direct, and descriptive names. It’s worth the time to choose a good name as it is part of vocabulary necessary to express what the software is doing. For example, PARCBuffer is a good, descriptive name. Shortening this to something like `PBuf` loses all descriptive value.
+Use clear, direct, and descriptive names. It’s worth the time to choose a good name as it is part of vocabulary necessary to express what the software is doing. For example, `PARCBuffer` is a good, descriptive name. Shortening this to something like `PBuf` loses all descriptive value.
 
-Pro-tip! If you have to explain the name, it’s a bad name.
+If you have to explain the name, it’s a bad name.
 
 ### Naming as an Alternative to Commenting
 
@@ -36,9 +36,6 @@ But the function name `uint32_t PARCBuffer_GetUint32Position()`
 includes unnecessary information about the return type and should be
 renamed to indicate the utility of the return value rather than its type.
 
-### Use CamelCase Naming
-Use ”CamelCase” naming for composite names.
-
 PARC has been a source of several different naming conventions,
 arguably as the result of a lack of type checking by compilers and
 interpreters and the checking left to the eye of the beholder.
@@ -46,6 +43,9 @@ Overtime, modern languages offer sophisticated type checking and the modern
 C compiler is no exception.
 So there is no need for 'Hungarian Notation,'
 or 'Type Last' styles of naming both of which make refactoring code more difficult.
+
+### Use CamelCase Naming
+Use ”CamelCase” naming for composite names.
 
 The `Naming Conventions in C Programs` document offers a detailed description
 of the use of CamelCase in naming namespaces, files, functions, and constants.
